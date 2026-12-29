@@ -1,0 +1,57 @@
+[
+  {
+    "company": "Infosys",
+    "email": "infosys.hr2026@gmail.com",
+    "phone": "",
+    "rating": 3,
+    "comment": "I also got this fake offer, asked money",
+    "verdict": "Likely Fake",
+    "score": 100,
+    "id": 1798472724683,
+    "createdAt": "2026-12-28T15:45:24.683Z"
+  },
+  {
+    "company": "Infosys",
+    "email": "infosys.hr2026@gmail.com",
+    "phone": "",
+    "rating": 1,
+    "comment": "I also got this fake offer, asked money",
+    "verdict": "Likely Fake",
+    "score": 100,
+    "id": 1798472670809,
+    "createdAt": "2026-12-28T15:44:30.809Z"
+  },
+  {
+    "id": 1,
+    "company": "Infosys (Demo Fake)",
+    "email": "infosys.hr2026@gmail.com",
+    "phone": "",
+    "rating": 1,
+    "comment": "Demo sample: Asked Rs.1999 registration fee on WhatsApp.",
+    "verdict": "Likely Fake",
+    "score": 95,
+    "createdAt": "2026-12-28T15:29:06.178Z"
+  },
+  {
+    "id": 2,
+    "company": "TCS (Demo Fake)",
+    "email": "tcs.training@yahoo.com",
+    "phone": "",
+    "rating": 1,
+    "comment": "Demo sample: Asked training fee before joining.",
+    "verdict": "Likely Fake",
+    "score": 90,
+    "createdAt": "2026-12-28T15:29:06.181Z"
+  },
+  {
+    "id": 3,
+    "company": "TechNova Solutions (Demo)",
+    "email": "hr@technovasolutions.in",
+    "phone": "",
+    "rating": 5,
+    "comment": "Demo sample: Company domain email, no fee, proper interview.",
+    "verdict": "Low Risk",
+    "score": 10,
+    "createdAt": "2026-12-28T15:29:06.181Z"
+  }
+]
