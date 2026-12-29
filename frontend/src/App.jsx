@@ -1,6 +1,5 @@
-
 import {useEffect,useState} from 'react';
-const API='http://localhost:5000';
+const API=import.meta.env.VITE_API_URL||'http://localhost:5000';
 const fake=`Congratulations! You are selected for Infosys internship without interview. Salary Rs.45000 per month. Pay Rs.1999 registration fee within 2 hours to UPI. Contact infosys.hr2026@gmail.com on WhatsApp. Send Aadhaar and PAN.`;
 const genuine=`Dear Student, After your interview, we offer Intern role at TechNova Solutions. HR Manager, hr@technovasolutions.in, Company address: Hyderabad. Joining date and stipend details are mentioned. No fee is required. Website: www.technovasolutions.in`;
 export default function App(){
